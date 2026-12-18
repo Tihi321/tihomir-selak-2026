@@ -8,6 +8,7 @@ import SiteFooter from '../components/system/SiteFooter.astro';
 import SiteHeader from '../components/system/SiteHeader.astro';
 import { experience } from '../data/experience';
 import { site } from '../data/site';
+import { ai } from '../data/ai';
 import { work } from '../data/work';
 import SystemLayout from '../layouts/SystemLayout.astro';
 import { fetchPublishedSlugs, linkWork } from '../lib/blogFeed';
@@ -34,7 +35,9 @@ const steps = [
           At Pixotope I lead a frontend team and stay hands-on across
           TypeScript, React, Node.js, Rust and Python, building the control,
           service and tooling layers behind real-time AR and virtual production.
-          Before software I worked in video production and live AV.
+          Outside work I build with AI: multi-agent pipelines, MCP servers, LLM
+          tooling and local speech models. Before software I worked in video
+          production and live AV.
         </p>
         <dl class="intro__slots">
           <div class="intro__slot">
@@ -81,6 +84,16 @@ const steps = [
               <a href={`${site.blog}/writing/`}>Writing lives on the blog</a>
             </p>
           </div>
+        </Fragment>
+      </Section>
+
+      <Section id="ai" label="AI">
+        <p class="note">
+          Independent projects, all public on GitHub. I build them with an agent
+          workflow of specs, reviews and acceptance tests.
+        </p>
+        <Fragment slot="wide">
+          <IndexGrid entries={ai} />
         </Fragment>
       </Section>
 

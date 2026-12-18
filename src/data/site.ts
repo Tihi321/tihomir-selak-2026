@@ -1,9 +1,9 @@
 export const site = {
   name: 'Tihomir Selak',
-  title: 'Development Team Lead and software engineer',
-  role: 'Development Team Lead and software engineer. I build real-time systems, developer tools, and the teams that ship them.',
+  title: 'Development Team Lead, software engineer and AI builder',
+  role: 'Senior software engineer and team lead. I build real-time systems, AI agent tools, and the teams that ship them.',
   description:
-    'Tihomir Selak is a Development Team Lead and software engineer building real-time systems, developer tools and the teams that ship them.',
+    'Tihomir Selak is a Development Team Lead and senior software engineer building real-time systems, AI agent tools and the teams that ship them.',
   now: 'Development Team Lead at Pixotope, employed by TrackMen GmbH',
   based: 'Augsburg, Germany',
   url: 'https://tihomir-selak.from.hr',

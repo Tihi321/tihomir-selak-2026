@@ -26,7 +26,7 @@ test('lists six work cards, links only to blog posts, and no writing rows', asyn
 }) => {
   await page.goto('/');
 
-  const cards = page.locator('.project-card');
+  const cards = page.locator('#work .project-card');
   await expect(cards).toHaveCount(6);
   const hrefs = await cards
     .locator('a')
@@ -38,6 +38,14 @@ test('lists six work cards, links only to blog posts, and no writing rows', asyn
   }
 
   await expect(page.locator('.writing-item')).toHaveCount(0);
+
+  const aiLinks = page.locator('#ai .project-card a');
+  await expect(aiLinks).toHaveCount(6);
+  for (const href of await aiLinks.evaluateAll((links) =>
+    links.map((a) => a.getAttribute('href') ?? ''),
+  )) {
+    expect(href).toMatch(/^https:\/\/github\.com\/Tihi321\/[a-z0-9-]+$/);
+  }
   await expect(
     page
       .getByRole('main')
